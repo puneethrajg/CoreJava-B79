@@ -8,7 +8,7 @@ public class LLElementSearchSlowFast {
 
 	public static void main(String[] args) {
 
-		LinkedList<Integer> l1 = new LinkedList<>(Arrays.asList(10, 20, 30, 40, 50, 60));
+		LinkedList<Integer> l1 = new LinkedList<>(Arrays.asList(10, 20, 30, 40));
 
 		Iterator<Integer> slow = l1.iterator();
 		Iterator<Integer> fast = l1.iterator();
